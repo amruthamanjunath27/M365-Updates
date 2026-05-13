@@ -1,0 +1,56 @@
+{
+  "intune": [
+    {
+      "title": "Microsoft Intune - Enhanced Device Compliance Policies",
+      "date": "2025-09-02 21:31",
+      "risk": "medium",
+      "id": "test-002"
+    }
+  ],
+  "defender": [
+    {
+      "title": "Exclusions overview - Microsoft Defender for Endpoint",
+      "date": "2025-09-01 01:12",
+      "risk": "medium",
+      "id": "https://learn.microsoft.com/en-us/defender-endpoint/navigate-defender-endpoint-antivirus-exclusions"
+    },
+    {
+      "title": "Protect security settings with tamper protection - Microsoft Defender for Endpoint",
+      "date": "2025-09-01 01:12",
+      "risk": "medium",
+      "id": "https://learn.microsoft.com/en-us/defender-endpoint/prevent-changes-to-security-settings-with-tamper-protection"
+    },
+    {
+      "title": "Deploy Defender for Servers in Microsoft Defender for Cloud - Microsoft Defender for Cloud",
+      "date": "2025-09-01 01:12",
+      "risk": "medium",
+      "id": "https://learn.microsoft.com/en-us/azure/defender-for-cloud/tutorial-enable-servers-plan"
+    },
+    {
+      "title": "Take response actions on a device in Microsoft Defender for Endpoint - Microsoft Defender for Endpoint",
+      "date": "2025-09-01 14:47",
+      "risk": "medium",
+      "id": "https://learn.microsoft.com/en-us/defender-endpoint/respond-machine-alerts"
+    },
+    {
+      "title": "Microsoft Defender for Endpoint - New Threat Detection Capabilities",
+      "date": "2025-09-02 21:31",
+      "risk": "high",
+      "id": "test-001"
+    }
+  ],
+  "purview": [
+    {
+      "title": "Email encryption in Microsoft 365",
+      "date": "2025-09-01 14:47",
+      "risk": "medium",
+      "id": "https://learn.microsoft.com/en-us/purview/email-encryption"
+    },
+    {
+      "title": "Extend sensitivity labeling on Windows",
+      "date": "2025-09-01 14:47",
+      "risk": "medium",
+      "id": "https://learn.microsoft.com/en-us/purview/information-protection-client"
+    }
+  ]
+}
